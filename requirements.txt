@@ -1,0 +1,13 @@
+python-dotenv
+pydantic
+openai
+langchain
+langgraph
+langchain-openai
+pytest
+fastapi
+uvicorn
+streamlit
+rich
+typer
+requests
